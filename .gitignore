@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+env/
+.venv/
+*.env
+htmlcov/
+coverage.xml
+node_modules/
+build/
+dist/
+npm-debug.log*
+yarn-*.log*
+.vscode/

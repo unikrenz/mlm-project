@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+neo4j
+python-dotenv
+pydantic
+pytest
+pytest-asyncio
+httpx
+pyairtable
+pdoc3
